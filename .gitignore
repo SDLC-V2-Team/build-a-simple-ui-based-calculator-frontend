@@ -1,0 +1,9 @@
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore node_modules if any (none currently)
+node_modules/
+
+# Ignore any generated directory
+.env
